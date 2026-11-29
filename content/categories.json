@@ -1,0 +1,22 @@
+[
+  {
+    "slug": "school-uniforms",
+    "name": "School Uniforms"
+  },
+  {
+    "slug": "corporate-uniforms",
+    "name": "Corporate and Institutional Uniforms"
+  },
+  {
+    "slug": "custom-clothing",
+    "name": "Custom-Made Clothing"
+  },
+  {
+    "slug": "casual-wear",
+    "name": "Casual Wear"
+  },
+  {
+    "slug": "other-garments",
+    "name": "Other Tailored Garments"
+  }
+]

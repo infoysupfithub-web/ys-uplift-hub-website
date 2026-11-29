@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "school-uniform-enquiry",
+    "name": "School uniform enquiries",
+    "category": "school-uniforms",
+    "image": "shirts.webp",
+    "description": "Discuss uniform requirements for your school, including garment types, quantities and design preferences.",
+    "visible": true,
+    "demonstration": true,
+    "garment_type": "To be agreed during consultation",
+    "customization": [
+      "Design and garment type",
+      "Colour preferences",
+      "Size information and measurements",
+      "Quantity and preferred completion date"
+    ],
+    "availability": "Production capability, materials, sizes, price and lead time must be confirmed by the team."
+  },
+  {
+    "slug": "institutional-uniform-enquiry",
+    "name": "Workwear & institutional enquiries",
+    "category": "corporate-uniforms",
+    "image": "clothing.webp",
+    "description": "Explore a garment-production inquiry for your company or institution.",
+    "visible": true,
+    "demonstration": true,
+    "garment_type": "To be agreed during consultation",
+    "customization": [
+      "Design and garment type",
+      "Colour preferences",
+      "Size information and measurements",
+      "Quantity and preferred completion date"
+    ],
+    "availability": "Production capability, materials, sizes, price and lead time must be confirmed by the team."
+  },
+  {
+    "slug": "custom-clothing-enquiry",
+    "name": "Clothing, made around your idea",
+    "category": "custom-clothing",
+    "image": "workshop1.png",
+    "description": "Share a garment idea and discuss tailoring requirements with the team.",
+    "visible": true,
+    "demonstration": true,
+    "garment_type": "To be agreed during consultation",
+    "customization": [
+      "Design and garment type",
+      "Colour preferences",
+      "Size information and measurements",
+      "Quantity and preferred completion date"
+    ],
+    "availability": "Production capability, materials, sizes, price and lead time must be confirmed by the team."
+  },
+  {
+    "slug": "casual-wear-enquiry",
+    "name": "Everyday clothing enquiries",
+    "category": "casual-wear",
+    "image": "casual.webp",
+    "description": "Tell us about the everyday garments you would like to have made.",
+    "visible": true,
+    "demonstration": true,
+    "garment_type": "To be agreed during consultation",
+    "customization": [
+      "Design and garment type",
+      "Colour preferences",
+      "Size information and measurements",
+      "Quantity and preferred completion date"
+    ],
+    "availability": "Production capability, materials, sizes, price and lead time must be confirmed by the team."
+  },
+  {
+    "slug": "other-tailoring-enquiry",
+    "name": "Other tailored garment enquiries",
+    "category": "other-garments",
+    "image": "tailoring.webp",
+    "description": "Have a different garment in mind? Discuss the scope with our team.",
+    "visible": true,
+    "demonstration": true,
+    "garment_type": "To be agreed during consultation",
+    "customization": [
+      "Design and garment type",
+      "Colour preferences",
+      "Size information and measurements",
+      "Quantity and preferred completion date"
+    ],
+    "availability": "Production capability, materials, sizes, price and lead time must be confirmed by the team."
+  }
+]

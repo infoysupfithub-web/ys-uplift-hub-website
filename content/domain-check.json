@@ -1,0 +1,16 @@
+[
+  {
+    "domain": "ysuplifthub.org",
+    "http_status": 404,
+    "interpretation": "No registry record returned; registrar availability and pricing still need confirmation.",
+    "checked_on": "2026-11-28",
+    "method": "Public RDAP lookup"
+  },
+  {
+    "domain": "ysuplifthub.com",
+    "http_status": 404,
+    "interpretation": "No registry record returned; registrar availability and pricing still need confirmation.",
+    "checked_on": "2026-11-28",
+    "method": "Public RDAP lookup"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "slug": "article-layout-preview",
+  "title": "News article layout preview",
+  "category": "Development preview",
+  "excerpt": "A reusable editorial layout for future verified updates.",
+  "body": [
+    "This is a demonstration of the article layout, not an organizational announcement.",
+    "Add approved news to content/news.json. The template supports a headline, category, publication date, cover photograph and article paragraphs. Publish only verified information."
+  ],
+  "image": "tailoring.webp",
+  "image_alt": "Illustrative stock photograph of sewing",
+  "published": false
+}

@@ -1,0 +1,44 @@
+{
+  "name": "YS UPLIFT Hub",
+  "tagline": "Youth Skills. Greater Opportunities.",
+  "email": "info.ysupfithub@gmail.com",
+  "phone": "+250 794 675 333",
+  "phone_link": "+250794675333",
+  "whatsapp": "250794675333",
+  "location": "Kigali, Rwanda",
+  "social_links": [
+  {"label": "LinkedIn", "url": "https://www.linkedin.com/in/ys-uplift-hub-742372451"},
+  {"label": "Instagram", "url": "https://www.instagram.com/ysuplifthub/"}
+],
+  "leadership": {
+  "name": "Belise IRADUKUNDA",
+  "role": "Co-Founder & CTO",
+  "biography": "Belise Iradukunda is a Co-Founder and the Chief Technology Officer of YS UPLIFT Hub. She is a data professional with more than four years of experience in financial administration, operations, customer service and team supervision. She brings skills in data analysis, reporting, budgeting and stakeholder communication to the organization, and she is committed to helping young people turn practical skills into opportunities.",
+  "photo": "Belise_passport_photo.jpeg"
+},
+  "privacy_retention_days": 180,
+  "hero_image": "tailoring.webp",
+  "workshop_image": "workshop1.png",
+  "image_metadata": {
+    "tailoring.webp": {
+      "kind": "stock",
+      "alt": "Illustrative stock photograph: hands operating a sewing machine on fabric"
+    },
+    "workshop1.png": {
+      "kind": "stock",
+      "alt": "Illustrative stock photograph: a woman using a sewing machine"
+    },
+    "shirts.webp": {
+      "kind": "stock",
+      "alt": "Illustrative stock photograph: white shirts on hangers"
+    },
+    "casual.webp": {
+      "kind": "stock",
+      "alt": "Illustrative stock photograph: casual shirts on a rack"
+    },
+    "clothing.webp": {
+      "kind": "stock",
+      "alt": "Illustrative stock photograph: shirts hanging on a rack"
+    }
+  }
+}

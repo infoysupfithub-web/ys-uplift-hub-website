@@ -1,0 +1,11 @@
+.venv/
+.env
+instance/*
+!instance/.gitkeep
+__pycache__/
+.pytest_cache/
+*.pyc
+
+test-artifacts/
+test-results/
+smtp_test.py
